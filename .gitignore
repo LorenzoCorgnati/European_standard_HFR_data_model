@@ -1,3 +1,7 @@
 # Microsoft Word extensions
 *.docx
 *.doc
+
+# Microsoft Excel extensions
+*.xlsx
+*.xls
